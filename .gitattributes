@@ -1,0 +1,9 @@
+* linguist-vendored=false
+*.md linguist-documentation=true
+*.cs linguist-language=csharp linguist-detectable=true
+*.js linguist-language=JavaScript linguist-detectable=true
+*.lua linguist-language=Lua linguist-detectable=true
+*.py linguist-language=Python linguist-detectable=true
+*.sh linguist-language=Shell linguist-detectable=true
+# g9df-f6aa
+# pqetbz
